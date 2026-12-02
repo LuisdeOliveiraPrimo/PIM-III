@@ -117,6 +117,7 @@ Palavras-chave: Gestão de Estoque. ASP.NET Core. SQLite. C#. Dashboard. Invent�
 
 ## ✍️ Contribuição
 
+[Murilo da Silva Moreira](https://github.com/MuriloSilva0908)\
 Contribuições são bem-vindas: abra issues para bugs ou features e envie pull requests com descrições claras das mudanças.
 
 ---
